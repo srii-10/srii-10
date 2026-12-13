@@ -1,4 +1,4 @@
-![Header](img/header%20github.png)
+<img width="1584" height="396" alt="banner" src="https://github.com/user-attachments/assets/7c1dc3c2-c22f-4b7d-aa78-df8891be2e51" />
 
 ## Hi, I'm Sri Septina 👋
 
